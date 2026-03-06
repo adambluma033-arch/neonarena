@@ -1,0 +1,5 @@
+{
+  "name": "neon-arena-server",
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "peer": "^1.0.0" }
+}
